@@ -1,0 +1,65 @@
+{
+  "brand": "CHUYỆN BỰA NGƯỜI QUE",
+  "handle": "@chuyenbuanguoique",
+  "items": [
+    {
+      "code": "#01",
+      "label": "Phân khúc bàn phím cơ gọn bàn Switch êm",
+      "category": "Phím & Chuột",
+      "episodes": [
+        "Tập 02"
+      ],
+      "price_hint": "~850K - 1.25TR",
+      "usp": "Gõ êm mượt không làm phiền đồng nghiệp, pin trâu 3 mode kết nối",
+      "con": "Bản gọn/split lược bỏ cụm phím số Numpad riêng (kế toán cần lưu ý)",
+      "thumb": "img/01.jpg",
+      "url": "https://s.shopee.vn/3B9awKfyON"
+    },
+    {
+      "code": "#02",
+      "label": "Giải pháp đèn bàn/treo màn hình chống lóa",
+      "category": "Đèn & Màn hình",
+      "episodes": [],
+      "price_hint": "~450K - 750K",
+      "usp": "Rọi sáng đúng vùng phím không hắt chói màn hình, tiết kiệm mặt bàn",
+      "con": "Không hợp màn hình cong gù dày > 3.5cm hoặc viền quá sát camera",
+      "thumb": "img/02.jpg",
+      "url": "https://s.shopee.vn/8fUXUVFMag"
+    },
+    {
+      "code": "#03",
+      "label": "Ghế lưới công thái học văn phòng ngồi 8 tiếng",
+      "category": "Ghế & Công thái học",
+      "episodes": [
+        "Tập 01"
+      ],
+      "price_hint": "~2.2TR - 3.5TR",
+      "usp": "Lưng lưới thoáng khí mùa nóng, đỡ thắt lưng ngồi 8 tiếng đỡ mỏi",
+      "con": "Nệm lưới dưới 2.5tr dễ chùng nhẹ sau 2 năm nếu trọng lượng > 85kg",
+      "thumb": "img/03.jpg",
+      "url": "https://s.shopee.vn/7VIa6Q4iN1"
+    },
+    {
+      "code": "#04",
+      "label": "Delux M618 Vertical Mouse (Góc nghiêng 57°)",
+      "category": "Phím & Chuột",
+      "episodes": [],
+      "price_hint": "~490K - 1.35TR",
+      "usp": "Góc nghiêng 57 độ giữ xương cẳng tay tự nhiên khi làm việc 8 tiếng",
+      "con": "Mất 3-5 ngày đầu làm quen, không hợp chơi game FPS tốc độ cao",
+      "thumb": "img/04.jpg",
+      "url": "https://s.shopee.vn/8pnxgxxQBQ"
+    },
+    {
+      "code": "#05",
+      "label": "TuneWear ALMIGHTY DOCK USB 3.2 Vỏ Nhôm",
+      "category": "Phụ kiện & Hub",
+      "episodes": [],
+      "price_hint": "~420K - 690K",
+      "usp": "Vỏ nhôm tản nhiệt ổn định, không rớt tín hiệu màn hình khi sạc 100W",
+      "con": "Thân nhôm hơi ấm khi cắm full cổng + xuất màn 4K liên tục",
+      "thumb": "img/05.jpg",
+      "url": "https://s.shopee.vn/8fUXUhnlmI"
+    }
+  ]
+}

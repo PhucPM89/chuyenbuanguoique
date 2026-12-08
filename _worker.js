@@ -11,7 +11,7 @@ export default {
     const url = new URL(request.url);
     const parts = url.pathname.replace(/^\/+|\/+$/g, "").split("/");
     if (parts[0] === "go" && parts[1]) {
-      const code = parts[1].replace(/^#/, "").toLowerCase();
+      const code = parts[1].replace(/^#/, "").toLowerCase().padStart(2, "0");
       const target = ROUTES[code];
       if (target) {
         const slug = url.searchParams.get("utm_content") || code;
